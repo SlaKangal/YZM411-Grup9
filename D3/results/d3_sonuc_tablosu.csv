@@ -1,0 +1,11 @@
+Adım,Yöntem ve ayar,Ölçüt,Tahmin,Geliştirme,Kontrol,Not
+D3,ResNet-18 + k-NN (k=3); bellek 5/sınıf,Accuracy / macro-F1,başlangıç noktası,k=3 doğrulamada seçildi (ortak baseline),"0,82 / 0,81",
+D3,ResNet-18 + k-NN (k=3); bellek 15/sınıf,Accuracy / macro-F1,m=5'ten yüksek,k=3 doğrulamada seçildi (ortak baseline),"0,87 / 0,86",
+D3,ResNet-18 + k-NN (k=3); bellek 30/sınıf,Accuracy / macro-F1,m=15'ten yüksek; kazanç 5→15'ten küçük,k=3 doğrulamada seçildi (ortak baseline),"0,88 / 0,88",
+D3,DINOv2-S/14 + k-NN (k=3); bellek 5/sınıf,Accuracy / macro-F1,başlangıç noktası,k=3 doğrulamada seçildi (ortak baseline),"0,94 / 0,94",
+D3,DINOv2-S/14 + k-NN (k=3); bellek 15/sınıf,Accuracy / macro-F1,m=5'ten yüksek,k=3 doğrulamada seçildi (ortak baseline),"0,96 / 0,96",
+D3,DINOv2-S/14 + k-NN (k=3); bellek 30/sınıf,Accuracy / macro-F1,m=15'ten yüksek; kazanç 5→15'ten küçük,k=3 doğrulamada seçildi (ortak baseline),"0,96 / 0,96",
+D3,CLIP ViT-B/16 + k-NN (k=11); bellek 5/sınıf,Accuracy / macro-F1,başlangıç noktası,k=11 doğrulamada seçildi (ortak baseline),"0,84 / 0,83","k > m (k=11, m=5)"
+D3,CLIP ViT-B/16 + k-NN (k=11); bellek 15/sınıf,Accuracy / macro-F1,m=5'ten yüksek,k=11 doğrulamada seçildi (ortak baseline),"0,91 / 0,91",
+D3,CLIP ViT-B/16 + k-NN (k=11); bellek 30/sınıf,Accuracy / macro-F1,m=15'ten yüksek; kazanç 5→15'ten küçük,k=11 doğrulamada seçildi (ortak baseline),"0,94 / 0,94",
+D3-hata incelemesi sonrası,CLIP ViT-B/16 + k-NN (k=1); bellek 5/sınıf,Accuracy / macro-F1,k > m hatayı artırıyor; k=1 azaltır,yok (k=1 doğrulamada seçilmedi),"0,87 / 0,86","ek analiz; ana sonuç değil, hata incelemesinden sonra denendi"

@@ -1,0 +1,7 @@
+grup,ds_idx,dosya,gercek,tahmin_m5,tahmin_m15,tahmin_m30,oy_m5 (ilk 3),oy_m30 (ilk 3),k1_m5_dogru
+duzelen,1877,accordion/image_0010.jpg,accordion,grand_piano,grand_piano,accordion,"grand_piano:5, accordion:4, euphonium:1","accordion:8, grand_piano:3",True
+duzelen,6026,lamp/image_0038.jpg,lamp,windsor_chair,lamp,lamp,"windsor_chair:4, lamp:2, chandelier:2","lamp:7, chandelier:4",True
+kalici,4019,cougar_face/image_0050.jpg,cougar_face,kangaroo,cougar_body,cougar_body,"kangaroo:5, cougar_body:4, beaver:1","cougar_body:7, kangaroo:3, cougar_face:1",False
+kalici,8639,yin_yang/image_0023.jpg,yin_yang,watch,watch,watch,"watch:4, cellphone:2, cup:1",watch:11,False
+bozulan,4466,dolphin/image_0008.jpg,dolphin,dolphin,laptop,laptop,"dolphin:5, laptop:4, cellphone:2","laptop:8, dolphin:3",False
+bozulan,33,Faces/image_0034.jpg,Faces,Faces,Faces_easy,Faces_easy,"Faces:5, Faces_easy:4, dalmatian:1","Faces_easy:6, Faces:5",False

@@ -1,0 +1,5 @@
+kaynak,ad ve sürüm,yer,lisans
+Veri,Caltech-101 (101_ObjectCategories; BACKGROUND_Google çıkarıldı),https://data.caltech.edu/records/mzrjq-6wc02,CC BY 4.0
+ResNet-18,"torchvision ResNet18_Weights.IMAGENET1K_V1 (avgpool, 512)",torchvision,BSD-3-Clause (kod); ağırlıklar ImageNet ile eğitilmiştir
+DINOv2-S/14,"facebook/dinov2-small (CLS, 384)",Hugging Face,Apache-2.0
+CLIP ViT-B/16,"openai/clip-vit-base-patch16 (görsel kodlayıcı + projeksiyon, 512)",Hugging Face,MIT
