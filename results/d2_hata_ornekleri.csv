@@ -1,0 +1,13 @@
+gövde,tür,sorgu dosyası,P@10 L2,P@10 Ham,P@10 Merkezleme + L2
+ResNet-18,ham ile en çok düşen,joshua_tree/image_0044.jpg,1.0,0.0,
+ResNet-18,ham ile en çok düşen,joshua_tree/image_0038.jpg,1.0,0.0,
+ResNet-18,merkezlemeyle en çok iyileşen,starfish/image_0034.jpg,0.1,,0.8
+ResNet-18,merkezlemeyle en çok iyileşen,euphonium/image_0042.jpg,0.2,,0.8
+DINOv2-S/14,ham ile en çok düşen,ketch/image_0108.jpg,0.8,0.7,
+DINOv2-S/14,ham ile en çok düşen,ketch/image_0098.jpg,0.8,0.7,
+DINOv2-S/14,merkezlemeyle en çok iyileşen,elephant/image_0010.jpg,0.3,,0.5
+DINOv2-S/14,merkezlemeyle en çok iyileşen,barrel/image_0033.jpg,0.7,,0.8
+CLIP ViT-B/16,ham ile en çok düşen,buddha/image_0007.jpg,1.0,0.4,
+CLIP ViT-B/16,ham ile en çok düşen,ibis/image_0004.jpg,1.0,0.4,
+CLIP ViT-B/16,merkezlemeyle en çok iyileşen,helicopter/image_0072.jpg,0.4,,0.9
+CLIP ViT-B/16,merkezlemeyle en çok iyileşen,Faces/image_0391.jpg,0.0,,0.4

@@ -1,0 +1,10 @@
+gövde,koşul,en sık görünenin sorgu sayısı,hiç görünmeyen bellek oranı,en sık görünen dosya
+ResNet-18,Ham,343,0.5398268398268399,bass/image_0008.jpg
+ResNet-18,L2,21,0.07748917748917748,gramophone/image_0028.jpg
+ResNet-18,Merkezleme + L2,25,0.09307359307359307,scorpion/image_0077.jpg
+DINOv2-S/14,Ham,18,0.10779220779220779,schooner/image_0022.jpg
+DINOv2-S/14,L2,17,0.09913419913419913,ketch/image_0097.jpg
+DINOv2-S/14,Merkezleme + L2,17,0.09913419913419913,windsor_chair/image_0003.jpg
+CLIP ViT-B/16,Ham,49,0.2748917748917749,kangaroo/image_0057.jpg
+CLIP ViT-B/16,L2,24,0.13982683982683983,schooner/image_0022.jpg
+CLIP ViT-B/16,Merkezleme + L2,21,0.09437229437229437,schooner/image_0022.jpg
