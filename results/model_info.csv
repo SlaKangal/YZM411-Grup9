@@ -1,0 +1,4 @@
+model_key,model,ogrenme,agirlik,embedding_boyutu,parametre_sayisi_M,lisans,lisans_kaynagi,torch,torchvision,python,transformers,hf_commit
+resnet18,ResNet-18 (ImageNet denetimli),Denetimli: ImageNet-1k sinif etiketleri,ResNet18_Weights.IMAGENET1K_V1,512,11.18,BSD-3-Clause (torchvision),https://github.com/pytorch/vision/blob/main/LICENSE,2.14.1+cu130,0.29.1+cu130,3.13.18,,
+dinov2_s14,DINOv2-S/14 (self-supervised),Self-supervised: etiketsiz self-distillation (DINO + iBOT),facebook/dinov2-small,384,22.06,Apache-2.0,https://huggingface.co/facebook/dinov2-small,2.14.1+cu130,0.29.1+cu130,3.13.18,5.24.1,ed25f3a31f01632728cabb09d1542f84ab7b0056
+clip_b16,CLIP ViT-B/16 (gorsel kodlayici),Goruntu-metin kontrastif ogrenme (dogal dil denetimi),openai/clip-vit-base-patch16,512,86.19,MIT (OpenAI CLIP),https://github.com/openai/CLIP/blob/main/LICENSE,2.14.1+cu130,0.29.1+cu130,3.13.18,5.24.1,57c216476eefef5ab752ec549e440a49ae4ae5f3

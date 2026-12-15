@@ -1,0 +1,21 @@
+{
+  "resnet18": {
+    "pooling": "avgpool",
+    "res": 224,
+    "k": 3,
+    "C": 100.0
+  },
+  "dinov2_s14": {
+    "pooling": "cls",
+    "res": 224,
+    "k": 3,
+    "C": 10.0
+  },
+  "clip_b16": {
+    "pooling": "proj",
+    "res": 224,
+    "k": 11,
+    "C": 100.0
+  },
+  "_not": "k ve C yalnizca val (5/sinif) ile secildi; query hic kullanilmadi. D1, D3 ve D5 bu degerleri sabit kullanir."
+}

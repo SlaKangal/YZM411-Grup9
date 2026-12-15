@@ -1,0 +1,186 @@
+model_key,model,sorgu_sinifi,ilk_sonuc_sinifi,hata_sayisi,toplam_top1_hata
+resnet18,ResNet-18,Faces,Faces_easy,9,166
+resnet18,ResNet-18,chair,windsor_chair,9,166
+resnet18,ResNet-18,ketch,schooner,7,166
+resnet18,ResNet-18,crocodile_head,crocodile,6,166
+resnet18,ResNet-18,crocodile,crocodile_head,6,166
+resnet18,ResNet-18,crayfish,scorpion,5,166
+resnet18,ResNet-18,crab,crayfish,4,166
+resnet18,ResNet-18,flamingo_head,flamingo,3,166
+resnet18,ResNet-18,cougar_body,cougar_face,3,166
+resnet18,ResNet-18,kangaroo,llama,3,166
+resnet18,ResNet-18,cellphone,stapler,2,166
+resnet18,ResNet-18,Faces_easy,Faces,2,166
+resnet18,ResNet-18,cup,barrel,2,166
+resnet18,ResNet-18,scorpion,tick,2,166
+resnet18,ResNet-18,scorpion,crayfish,2,166
+resnet18,ResNet-18,sea_horse,crocodile_head,2,166
+resnet18,ResNet-18,sea_horse,hawksbill,2,166
+resnet18,ResNet-18,starfish,stegosaurus,2,166
+resnet18,ResNet-18,rhino,elephant,2,166
+resnet18,ResNet-18,flamingo_head,gramophone,2,166
+resnet18,ResNet-18,Leopards,joshua_tree,2,166
+resnet18,ResNet-18,brain,nautilus,2,166
+resnet18,ResNet-18,beaver,emu,2,166
+resnet18,ResNet-18,beaver,crocodile,1,166
+resnet18,ResNet-18,butterfly,lotus,1,166
+resnet18,ResNet-18,butterfly,tick,1,166
+resnet18,ResNet-18,brain,crayfish,1,166
+resnet18,ResNet-18,beaver,llama,1,166
+resnet18,ResNet-18,cellphone,accordion,1,166
+resnet18,ResNet-18,beaver,chair,1,166
+resnet18,ResNet-18,beaver,bass,1,166
+resnet18,ResNet-18,bass,pizza,1,166
+resnet18,ResNet-18,bonsai,crocodile_head,1,166
+resnet18,ResNet-18,bonsai,sea_horse,1,166
+resnet18,ResNet-18,beaver,rooster,1,166
+resnet18,ResNet-18,beaver,hedgehog,1,166
+resnet18,ResNet-18,brain,ewer,1,166
+resnet18,ResNet-18,buddha,ewer,1,166
+resnet18,ResNet-18,butterfly,hawksbill,1,166
+resnet18,ResNet-18,butterfly,dragonfly,1,166
+resnet18,ResNet-18,Motorbikes,wheelchair,1,166
+resnet18,ResNet-18,barrel,stop_sign,1,166
+resnet18,ResNet-18,bass,crocodile_head,1,166
+resnet18,ResNet-18,bass,crocodile,1,166
+resnet18,ResNet-18,cougar_face,umbrella,1,166
+resnet18,ResNet-18,cougar_face,cougar_body,1,166
+resnet18,ResNet-18,cougar_face,bass,1,166
+resnet18,ResNet-18,cougar_body,beaver,1,166
+resnet18,ResNet-18,chandelier,watch,1,166
+resnet18,ResNet-18,chandelier,windsor_chair,1,166
+resnet18,ResNet-18,chandelier,menorah,1,166
+resnet18,ResNet-18,chandelier,ewer,1,166
+resnet18,ResNet-18,chair,euphonium,1,166
+resnet18,ResNet-18,chandelier,crayfish,1,166
+resnet18,ResNet-18,chandelier,chair,1,166
+resnet18,ResNet-18,chandelier,ceiling_fan,1,166
+resnet18,ResNet-18,chair,bass,1,166
+resnet18,ResNet-18,chair,chandelier,1,166
+resnet18,ResNet-18,ceiling_fan,dragonfly,1,166
+resnet18,ResNet-18,crayfish,Motorbikes,1,166
+resnet18,ResNet-18,elephant,crayfish,1,166
+resnet18,ResNet-18,electric_guitar,cougar_body,1,166
+resnet18,ResNet-18,crocodile,ferry,1,166
+resnet18,ResNet-18,crocodile,rooster,1,166
+resnet18,ResNet-18,flamingo,flamingo_head,1,166
+resnet18,ResNet-18,ewer,menorah,1,166
+resnet18,ResNet-18,elephant,rhino,1,166
+resnet18,ResNet-18,euphonium,menorah,1,166
+resnet18,ResNet-18,hawksbill,crocodile,1,166
+resnet18,ResNet-18,gramophone,cellphone,1,166
+resnet18,ResNet-18,crab,starfish,1,166
+resnet18,ResNet-18,crayfish,trilobite,1,166
+resnet18,ResNet-18,crayfish,crab,1,166
+resnet18,ResNet-18,crab,crocodile_head,1,166
+resnet18,ResNet-18,crab,butterfly,1,166
+resnet18,ResNet-18,crab,buddha,1,166
+resnet18,ResNet-18,llama,rhino,1,166
+resnet18,ResNet-18,llama,emu,1,166
+resnet18,ResNet-18,lamp,chair,1,166
+resnet18,ResNet-18,joshua_tree,sunflower,1,166
+resnet18,ResNet-18,helicopter,Motorbikes,1,166
+resnet18,ResNet-18,helicopter,revolver,1,166
+resnet18,ResNet-18,pigeon,ibis,1,166
+resnet18,ResNet-18,minaret,dragonfly,1,166
+resnet18,ResNet-18,pyramid,stop_sign,1,166
+resnet18,ResNet-18,pyramid,soccer_ball,1,166
+resnet18,ResNet-18,pyramid,hedgehog,1,166
+resnet18,ResNet-18,pyramid,tick,1,166
+resnet18,ResNet-18,schooner,ketch,1,166
+resnet18,ResNet-18,nautilus,rhino,1,166
+resnet18,ResNet-18,nautilus,rooster,1,166
+resnet18,ResNet-18,nautilus,umbrella,1,166
+resnet18,ResNet-18,sea_horse,crayfish,1,166
+resnet18,ResNet-18,scorpion,crab,1,166
+resnet18,ResNet-18,rooster,dragonfly,1,166
+resnet18,ResNet-18,sea_horse,hedgehog,1,166
+resnet18,ResNet-18,sea_horse,menorah,1,166
+resnet18,ResNet-18,stapler,revolver,1,166
+resnet18,ResNet-18,stapler,umbrella,1,166
+resnet18,ResNet-18,stegosaurus,menorah,1,166
+resnet18,ResNet-18,stegosaurus,rhino,1,166
+resnet18,ResNet-18,stop_sign,lamp,1,166
+resnet18,ResNet-18,umbrella,emu,1,166
+resnet18,ResNet-18,umbrella,lamp,1,166
+resnet18,ResNet-18,watch,stapler,1,166
+resnet18,ResNet-18,wheelchair,Motorbikes,1,166
+resnet18,ResNet-18,wheelchair,chair,1,166
+resnet18,ResNet-18,yin_yang,cellphone,1,166
+dinov2_s14,DINOv2-S/14,Faces,Faces_easy,10,50
+dinov2_s14,DINOv2-S/14,Faces_easy,Faces,7,50
+dinov2_s14,DINOv2-S/14,chair,windsor_chair,5,50
+dinov2_s14,DINOv2-S/14,crocodile,crocodile_head,3,50
+dinov2_s14,DINOv2-S/14,flamingo_head,flamingo,2,50
+dinov2_s14,DINOv2-S/14,stop_sign,lamp,2,50
+dinov2_s14,DINOv2-S/14,barrel,stop_sign,1,50
+dinov2_s14,DINOv2-S/14,cellphone,dollar_bill,1,50
+dinov2_s14,DINOv2-S/14,butterfly,crab,1,50
+dinov2_s14,DINOv2-S/14,butterfly,yin_yang,1,50
+dinov2_s14,DINOv2-S/14,butterfly,dragonfly,1,50
+dinov2_s14,DINOv2-S/14,cougar_body,cougar_face,1,50
+dinov2_s14,DINOv2-S/14,cougar_body,bass,1,50
+dinov2_s14,DINOv2-S/14,chair,umbrella,1,50
+dinov2_s14,DINOv2-S/14,crab,crayfish,1,50
+dinov2_s14,DINOv2-S/14,crocodile_head,crocodile,1,50
+dinov2_s14,DINOv2-S/14,cup,ewer,1,50
+dinov2_s14,DINOv2-S/14,elephant,stegosaurus,1,50
+dinov2_s14,DINOv2-S/14,cougar_face,cougar_body,1,50
+dinov2_s14,DINOv2-S/14,flamingo,flamingo_head,1,50
+dinov2_s14,DINOv2-S/14,ketch,schooner,1,50
+dinov2_s14,DINOv2-S/14,pyramid,revolver,1,50
+dinov2_s14,DINOv2-S/14,minaret,dragonfly,1,50
+dinov2_s14,DINOv2-S/14,schooner,ketch,1,50
+dinov2_s14,DINOv2-S/14,umbrella,lamp,1,50
+dinov2_s14,DINOv2-S/14,yin_yang,soccer_ball,1,50
+dinov2_s14,DINOv2-S/14,yin_yang,watch,1,50
+clip_b16,CLIP ViT-B/16,Faces,Faces_easy,8,87
+clip_b16,CLIP ViT-B/16,chair,windsor_chair,7,87
+clip_b16,CLIP ViT-B/16,crocodile,crocodile_head,7,87
+clip_b16,CLIP ViT-B/16,ketch,schooner,5,87
+clip_b16,CLIP ViT-B/16,cougar_body,cougar_face,4,87
+clip_b16,CLIP ViT-B/16,schooner,ketch,4,87
+clip_b16,CLIP ViT-B/16,crocodile_head,crocodile,3,87
+clip_b16,CLIP ViT-B/16,Faces_easy,Faces,2,87
+clip_b16,CLIP ViT-B/16,crayfish,dragonfly,2,87
+clip_b16,CLIP ViT-B/16,umbrella,chair,2,87
+clip_b16,CLIP ViT-B/16,flamingo_head,flamingo,2,87
+clip_b16,CLIP ViT-B/16,scorpion,crayfish,2,87
+clip_b16,CLIP ViT-B/16,sea_horse,crab,2,87
+clip_b16,CLIP ViT-B/16,airplanes,helicopter,1,87
+clip_b16,CLIP ViT-B/16,beaver,elephant,1,87
+clip_b16,CLIP ViT-B/16,beaver,hedgehog,1,87
+clip_b16,CLIP ViT-B/16,beaver,cougar_body,1,87
+clip_b16,CLIP ViT-B/16,barrel,euphonium,1,87
+clip_b16,CLIP ViT-B/16,crayfish,scorpion,1,87
+clip_b16,CLIP ViT-B/16,crab,starfish,1,87
+clip_b16,CLIP ViT-B/16,crab,crayfish,1,87
+clip_b16,CLIP ViT-B/16,cougar_face,cougar_body,1,87
+clip_b16,CLIP ViT-B/16,chandelier,ceiling_fan,1,87
+clip_b16,CLIP ViT-B/16,chandelier,flamingo_head,1,87
+clip_b16,CLIP ViT-B/16,butterfly,starfish,1,87
+clip_b16,CLIP ViT-B/16,cellphone,euphonium,1,87
+clip_b16,CLIP ViT-B/16,dolphin,laptop,1,87
+clip_b16,CLIP ViT-B/16,cup,umbrella,1,87
+clip_b16,CLIP ViT-B/16,flamingo_head,barrel,1,87
+clip_b16,CLIP ViT-B/16,flamingo,flamingo_head,1,87
+clip_b16,CLIP ViT-B/16,crocodile_head,sea_horse,1,87
+clip_b16,CLIP ViT-B/16,cup,ewer,1,87
+clip_b16,CLIP ViT-B/16,crocodile,sea_horse,1,87
+clip_b16,CLIP ViT-B/16,crocodile,stegosaurus,1,87
+clip_b16,CLIP ViT-B/16,laptop,stapler,1,87
+clip_b16,CLIP ViT-B/16,lamp,windsor_chair,1,87
+clip_b16,CLIP ViT-B/16,lamp,sea_horse,1,87
+clip_b16,CLIP ViT-B/16,lamp,chair,1,87
+clip_b16,CLIP ViT-B/16,pyramid,dragonfly,1,87
+clip_b16,CLIP ViT-B/16,pizza,menorah,1,87
+clip_b16,CLIP ViT-B/16,pizza,dragonfly,1,87
+clip_b16,CLIP ViT-B/16,minaret,dragonfly,1,87
+clip_b16,CLIP ViT-B/16,rhino,elephant,1,87
+clip_b16,CLIP ViT-B/16,sea_horse,ewer,1,87
+clip_b16,CLIP ViT-B/16,stapler,cellphone,1,87
+clip_b16,CLIP ViT-B/16,stapler,airplanes,1,87
+clip_b16,CLIP ViT-B/16,starfish,dragonfly,1,87
+clip_b16,CLIP ViT-B/16,trilobite,scorpion,1,87
+clip_b16,CLIP ViT-B/16,umbrella,pigeon,1,87
+clip_b16,CLIP ViT-B/16,yin_yang,watch,1,87

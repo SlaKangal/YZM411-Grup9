@@ -1,0 +1,16 @@
+{
+ "siniflar": [
+  "barrel",
+  "bass",
+  "ceiling_fan",
+  "elephant",
+  "kangaroo",
+  "minaret",
+  "nautilus",
+  "scorpion",
+  "trilobite",
+  "watch"
+ ],
+ "perplexity": 30,
+ "seed": 42
+}

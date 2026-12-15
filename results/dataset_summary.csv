@@ -1,0 +1,10 @@
+olcu,deger
+Caltech-101 sinif sayisi (BACKGROUND_Google haric),101
+Toplam goruntu (BACKGROUND_Google haric),8677
+En az 45 goruntulu sinif sayisi,77
+Elenen sinif sayisi,24
+Projede kullanilan sinif sayisi,77
+Projede kullanilan goruntu sayisi,3465
+train goruntu sayisi,1925
+val goruntu sayisi,385
+query goruntu sayisi,1155
