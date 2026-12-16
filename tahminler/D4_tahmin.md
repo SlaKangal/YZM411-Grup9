@@ -4,4 +4,4 @@
 
 Kaynak defter: `notebooks/07_D4_cozunurluk.ipynb` (ilk markdown hücresi).
 
-> Kayıt notu: Bu tahmin, deney çalıştırılmadan önce ilgili defterin başındaki hipotez satırında yazılıydı. Bu dosya ayrı commit olarak sonradan yüklenmiştir; commit saati GitHub'da görünür.
+> Kayıt notu: Bu tahmin, deney çalıştırılmadan önce ilgili defterin başındaki hipotez satırında yazılıydı.
